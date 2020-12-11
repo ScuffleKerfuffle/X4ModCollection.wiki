@@ -1,3 +1,4 @@
 Welcome to the wiki for Scuffle Kerfuffle's Mod Collection!
 
-Actual pages to be added soon.
+Current Pages:
+* [Scuffle's Equipment Mods](https://github.com/ScuffleKerfuffle/X4ModCollection/wiki/Scuffle's-Equipment-Mods)
